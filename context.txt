@@ -1,0 +1,100 @@
+- Hero
+Welcome To UrbanRide
+Rent The Best Quality Car's With Us
+We provide top-notch car rental services with affordable pricing and
+flexible options. Whether you're going on a trip or need a ride in
+town — we got you covered.
+
+- How it works
+
+How It Works
+Follow these 3 simple steps to book your perfect ride.
+
+const steps = [
+  {
+    id: 1,
+    title: "Choose Your Car",
+    desc: "Browse through our wide range of cars and pick the one that suits your journey.",
+    icon: <FaCarSide className="text-white text-2xl" />,
+  },
+  {
+    id: 2,
+    title: "Fill Booking Form",
+    desc: "Enter your name, email, and rental preferences in our quick booking form.",
+    icon: <FaWpforms className="text-white text-2xl" />,
+  },
+  {
+    id: 3,
+    title: "Start Your Journey",
+    desc: "With everything ready, it's time to enjoy your ride.",
+    icon: <FaCheckCircle className="text-white text-2xl" />,
+  },
+];
+
+
+- About us
+
+At SpeedyRides, we believe in making every journey
+seamless, safe, and enjoyable. Whether it's a quick city trip or a
+long vacation, we provide the perfect car for your needs — fast,
+reliable, and hassle-free.
+
+const points = [
+  {
+    icon: <FaRegSmileBeam className="text-white text-xl" />,
+    title: "Customer Happiness",
+    desc: "Rated 4.9/5 by 10,000+ users for excellent service and support.",
+  },
+  {
+    icon: <FaHandshake className="text-white text-xl" />,
+    title: "Trusted Partnerships",
+    desc: "We collaborate with top car providers to ensure best-in-class experience.",
+  },
+  {
+    icon: <FaGlobeAsia className="text-white text-xl" />,
+    title: "Wider Reach",
+    desc: "Services available in 20+ cities across the country — and growing!",
+  },
+];
+
+- review
+
+What Our Customers Say
+Real reviews from our happy customers who love to ride with us.
+
+const reviews = [
+  {
+    name: "Aman Verma",
+    review:
+      "Absolutely smooth experience! Booking was simple and the car was in perfect condition. Will use again.",
+    image: "src/assets/img/review1.jpg",
+    rating: 5,
+  },
+  {
+    name: "Priya Sharma",
+    review:
+      "Super convenient and affordable! Loved the flexibility and customer service. Highly recommended.",
+    image: "src/assets/img/review2.jpg",
+    rating: 4,
+  },
+  {
+    name: "Rahul Mehta",
+    review:
+      "Great selection of cars and fast support. The ride was smooth and pickup/drop was on time.",
+    image: "src/assets/img/review3.jpg",
+    rating: 5,
+  },
+];
+
+
+- footer 
+
+We make your rides smoother, faster, and more affordable. Your
+trusted car rental partner.
+
+Get In Touch
+ 123 Organic Street, London, UK
+ Email: support@UrbanRide.com
+ Phone: +44 123 456 7890
+
+  @copyright developed by champion programmers | All rights reserved

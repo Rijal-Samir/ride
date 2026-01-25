@@ -27,5 +27,5 @@ UrbanRide is a modern and responsive **car rental website frontend** built using
 
 ---
 
-## 📂 Project Structure
+
 
